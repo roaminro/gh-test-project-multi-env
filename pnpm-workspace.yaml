@@ -1,8 +1,9 @@
 packages:
   - '.'
-# minimumReleaseAgeExclude:
-#   - mastra
-#   - "@mastra/*"
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - mastra
+  - "@mastra/*"
 allowBuilds:
   bufferutil: true
   esbuild: true
